@@ -118,42 +118,6 @@ function Categories() {
   )
 }
 
-function TheMark() {
-  const views = [
-    { src: '/brand/three-quarter-left.webp', label: '3/4 Left' },
-    { src: '/brand/isometric.webp', label: 'Isometric' },
-    { src: '/brand/three-quarter-right.webp', label: '3/4 Right' },
-  ]
-  return (
-    <section className="relative overflow-hidden px-5 py-24 md:px-10">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(214,58,37,0.18),transparent_65%)]" />
-      <div className="relative mx-auto max-w-6xl text-center">
-        <p className="font-display uppercase tracking-[0.3em] text-paper">The Mark</p>
-        <h2 className="mt-2 font-display text-5xl uppercase md:text-7xl">
-          Torn from the <span className="text-flame">script.</span>
-        </h2>
-        <p className="mx-auto mt-4 max-w-xl text-cream/70">
-          A ripped notebook page, a scribbled-out plan and a crown for whoever wings it best. Every angle says the
-          same thing: we don't do rehearsals.
-        </p>
-        <div className="mt-14 grid items-center gap-10 md:grid-cols-3">
-          {views.map((v, i) => (
-            <figure key={v.label} className="group">
-              <img
-                src={v.src}
-                alt={`Off Script logo, ${v.label} view`}
-                className="animate-float mx-auto w-full max-w-xs transition duration-500 group-hover:scale-110"
-                style={{ animationDelay: `${i * 0.6}s` }}
-              />
-              <figcaption className="mt-4 font-display text-sm uppercase tracking-[0.3em] text-cream/40">{v.label}</figcaption>
-            </figure>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
 function Reviews() {
   const [i, setI] = useState(0)
   useEffect(() => {
@@ -210,7 +174,6 @@ export default function Home() {
       <Tape />
       <Drop />
       <Categories />
-      <TheMark />
       <Reviews />
       <Stories />
     </>

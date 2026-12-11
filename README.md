@@ -20,7 +20,7 @@ npm run build    # production build in dist/
 
 ## Pages
 
-- `/` home: announcement bar, hero with floating 3D logo, tape marquees, Drop 01 grid, category tiles, "The Mark" 3D logo showcase, reviews carousel, stories
+- `/` home: announcement bar, hero with floating 3D logo, tape marquees, Drop 01 grid, category tiles, reviews carousel, stories
 - `/shop` all products with category filter and sort
 - `/product/:slug` product page with sizes, quantity, add to cart, details accordion
 - `/about`, `/contact` (with FAQ), and a 404 page
